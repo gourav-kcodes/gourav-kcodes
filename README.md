@@ -2,10 +2,10 @@
 
 I am a 4th-year BS-MS student at IISER Pune, studying Data Science
 and Mathematics. My interest in ML started from curiosity about how
-recommendation systems work - and grew from there through projects,
+recommendation systems work and grew from there through projects,
 research, and eventually a published paper.
 
-What I enjoy most is working with real-world datasets - building 
+What I enjoy most is working with real-world datasets, building 
 models, extracting patterns, and finding insights. Whether it is 
 predicting mental health severity from clinical surveys, estimating 
 causal effects from observational data, or detecting sentiment and 
